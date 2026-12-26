@@ -1,0 +1,13 @@
+Libraries:- 
+gradio
+numpy
+pandas
+matplotlib
+scikit-learn
+lightgbm
+joblib
+
+Tech Stack
+1. Modeling: Python, Pandas, NumPy, Scikit-Learn, LightGBM, Joblib
+2. Visualization & UI: Matplotlib, Gradio
+3. Training & Deployment: Google Colab, Hugging Face Spaces
